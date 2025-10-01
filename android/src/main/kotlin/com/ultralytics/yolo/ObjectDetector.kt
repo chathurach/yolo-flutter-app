@@ -395,7 +395,7 @@ class ObjectDetector(
     // Thresholds (like setConfidenceThreshold, setIouThreshold in TFLiteDetector)
     private var confidenceThreshold = 0.25f
     private var iouThreshold = 0.4f
-    private var numItemsThreshold = 30
+    private var numItemsThreshold = 1000
 
     override fun setConfidenceThreshold(conf: Double) {
         confidenceThreshold = conf.toFloat()
